@@ -6,7 +6,7 @@
 /*   By: klima-do <klima-do@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/08 22:39:48 by klima-do          #+#    #+#             */
-/*   Updated: 2025/09/09 18:07:28 by klima-do         ###   ########.fr       */
+/*   Updated: 2025/09/09 18:13:20 by klima-do         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,7 +44,7 @@ static void	exec_command(char *cmd, char **envp)
 	path = get_path(envp, args[0]);
 	if (!path)
 	{
-		perror("path not find");
+		perror("Pasta não encontrada");
 		exit(127);
 	}
 	execve(path, args, envp);

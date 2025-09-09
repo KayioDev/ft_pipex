@@ -6,7 +6,7 @@
 /*   By: klima-do <klima-do@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/04 16:18:21 by klima-do          #+#    #+#             */
-/*   Updated: 2025/09/09 17:55:08 by klima-do         ###   ########.fr       */
+/*   Updated: 2025/09/09 18:16:58 by klima-do         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,7 +37,6 @@ typedef struct s_forks {
 void	create_fork(t_forks *forks);
 void	close_all_pipes(t_forks *forks);
 void	close_pipes_father(t_forks *forks);
-void	close_forks(int total, int pipes[][2], int fd_file, int fd_output);
 void	create_pipes(t_forks *forks);
 void	free_pipes(t_forks *forks);
 #endif
