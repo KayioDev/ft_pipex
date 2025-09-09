@@ -6,7 +6,7 @@
 #    By: klima-do <klima-do@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/09/08 17:19:34 by klima-do          #+#    #+#              #
-#    Updated: 2025/09/08 21:02:25 by klima-do         ###   ########.fr        #
+#    Updated: 2025/09/09 18:02:34 by klima-do         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -16,8 +16,10 @@ CFLAGS = -Wall -Werror -Wextra
 
 SRC_DIR = srcs
 SRC_FILES = get_path.c\
-			make_cmd.c\
-			close_files.c
+			close_pipes_father.c\
+			create_forks.c\
+			create_pipes.c\
+			close_forks.c
 SRCS = $(addprefix $(SRC_DIR)/, $(SRC_FILES)) main.c
 OBJS = $(SRCS:.c=.o)
 
